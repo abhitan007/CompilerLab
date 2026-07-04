@@ -576,9 +576,3 @@ Implementation of Programming Languages Laboratory (CS348)
 Department of Computer Science and Engineering
 
 Indian Institute of Technology Guwahati
-
----
-
-# License
-
-This repository is intended for academic and educational purposes. Please follow your institution's academic integrity policies before reusing any code.
